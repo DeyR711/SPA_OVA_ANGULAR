@@ -1,1 +1,17 @@
-/* You can add global styles to this file, and also import other style files */
+/* Global reset necesario para que el header y footer toquen los bordes de la ventana */
+html, body {
+	margin: 0;
+	padding: 0;
+	height: 100%;
+	background: #f8fafc; /* coincide con el fondo del componente */
+	font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+}
+
+/* Asegurar que app-root ocupe todo el alto para manejar layout vertical */
+app-root {
+	display: block;
+	min-height: 100vh;
+}
+
